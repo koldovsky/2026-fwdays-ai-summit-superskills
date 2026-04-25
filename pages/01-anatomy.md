@@ -51,34 +51,77 @@ brownfield-repo-surgeon/
 class: "!bg-white"
 ---
 
-# Мінімальний `SKILL.md`
+# Реальний `SKILL.md`: `gws-workflow-meeting-prep`
 
 ```md
 ---
-name: staff-pr-review
-description: Reviews pull requests for security, reliability, API compatibility,
-  observability, migrations, and team-specific engineering standards. Use when
-  reviewing PRs, diffs, patches, or merge requests.
+name: gws-workflow-meeting-prep
+description: Prepare for your next meeting — agenda, attendees,
+  and linked docs. Use when the user asks to get ready for a
+  meeting, build a pre-read, or pull context before a call.
 ---
 
-## Review priorities
+## Steps
 
-1. Block security and data-loss risks.
-2. Check backward compatibility for public APIs.
-3. Verify migrations and rollback path.
-4. Require tests for changed behavior.
-5. Prefer small, actionable comments.
+1. Read upcoming Google Calendar events.
+2. Resolve attendees via Google People.
+3. Fetch linked Google Docs and Drive files.
+4. Produce agenda + pre-read summary.
 ```
 
 <v-click>
 
 <div class="mt-5 text-teal-700">
 
-Найважливіше поле — `description`: саме воно вирішує, коли агент згадає про skill.
+Це справжній skill із Google Workspace Skills Library
+([mcpservers.org/agent-skills/googleworkspace/gws-workflow-meeting-prep](https://mcpservers.org/agent-skills/googleworkspace/gws-workflow-meeting-prep)). Поле `description`
+вирішує, коли агент згадає про skill.
 
 </div>
 
 </v-click>
+
+---
+class: "!bg-white"
+---
+
+# Три типи реальних skills
+
+<div class="grid grid-cols-3 gap-4 mt-5 text-sm">
+
+<div class="border border-slate-200 rounded p-4">
+
+### Primitives
+
+- атомарні дії
+- 1:1 з API
+- [`gws-gmail`](https://mcpservers.org/agent-skills/googleworkspace/gws-gmail), [`gws-calendar`](https://mcpservers.org/agent-skills/googleworkspace/gws-calendar), [`gws-docs`](https://mcpservers.org/agent-skills/googleworkspace/gws-docs)
+- "send email", "create event".
+
+</div>
+
+<div class="border border-slate-200 rounded p-4">
+
+### Workflows
+
+- багатокрокові процеси
+- комбінують primitives
+- [`gws-workflow-meeting-prep`](https://mcpservers.org/agent-skills/googleworkspace/gws-workflow-meeting-prep), [`gws-workflow-standup-report`](https://mcpservers.org/agent-skills/googleworkspace/gws-workflow-standup-report)
+- "prepare for next meeting".
+
+</div>
+
+<div class="border border-teal-200 rounded p-4 bg-teal-50/30">
+
+### Personas і recipes
+
+- роль або готовий playbook
+- [`persona-exec-assistant`](https://mcpservers.org/agent-skills/googleworkspace/persona-exec-assistant), [`recipe-create-presentation`](https://mcpservers.org/agent-skills/googleworkspace/recipe-create-presentation)
+- "поводься як виконавчий асистент".
+
+</div>
+
+</div>
 
 ---
 class: "!bg-white"
@@ -118,19 +161,19 @@ class: "!bg-white"
 
 ### Стандарти
 
-- agentskills.io
+- [agentskills.io](https://agentskills.io)
 - Open Agent Skills
 - сумісність між hosts.
 
 </div>
 
-<div class="border border-slate-200 rounded p-4">
+<div class="border border-teal-200 rounded p-4 bg-teal-50/30">
 
 ### Vendor skills
 
-- Anthropic official skills
-- Notion Skills
-- Codex Skills
+- [Anthropic official skills](https://github.com/anthropics/skills)
+- [Notion Skills](https://www.notion.so/skills)
+- [Google Workspace Skills](https://mcpservers.org/agent-skills/author/google) — Gmail, Calendar, Docs, Drive, Sheets, Slides, Tasks
 - GitHub `gh skill`.
 
 </div>
@@ -139,12 +182,11 @@ class: "!bg-white"
 
 ### Каталоги
 
+- [MCP Servers Agent Skills](https://mcpservers.org/agent-skills) — 100+ skills у одному index
 - [officialskills.sh](https://officialskills.sh)
 - [skills.sh](https://skills.sh)
 - [smithery.ai/skills](https://smithery.ai/skills)
-- MCP Servers Skills Library
-- curated GitHub lists
-- `npx skills`.
+- curated GitHub lists.
 
 </div>
 
@@ -154,8 +196,8 @@ class: "!bg-white"
 
 <div class="mt-6 p-4 border-l-4 border-teal-600 bg-teal-50/40">
 
-Впевнено краще брати vendor або official skills, а community skills — тільки
-після review.
+Впевнено краще брати vendor або official skills (Google, Anthropic, Notion), а
+community skills — тільки після review.
 
 </div>
 

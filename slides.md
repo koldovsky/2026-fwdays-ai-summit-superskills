@@ -9,11 +9,11 @@ drawings:
 transition: slide-left
 mdc: true
 overviewSnapshots: true
-layout: image
-image: /title-bg.png
-backgroundSize: contain
-class: "!bg-white"
+layout: cover
+class: "!bg-white text-slate-900"
 ---
+
+<TitleVisual />
 
 ---
 src: ./pages/00-intro.md

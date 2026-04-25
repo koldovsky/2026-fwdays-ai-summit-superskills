@@ -14,15 +14,53 @@ Agent Skills перетворюють **одноразовий хороший pr
 
 <v-click>
 
-<div class="mt-8 text-lg text-slate-700">
+<div class="mt-6 text-lg text-slate-700">
 
-Суперсила не в тому, що агент "щось знає".
-
-Суперсила в тому, що команда може **пакувати і передавати навички**.
+Не починайте з blank skill — починайте з існуючих vendor / community skills.
+Custom skills додавайте лише там, де процес вашої команди унікальний.
 
 </div>
 
 </v-click>
+
+---
+layout: center
+class: "!bg-white"
+---
+
+# З чого почати — реальні skills
+
+<div class="mt-6 grid grid-cols-2 gap-4 max-w-3xl mx-auto text-left text-sm">
+
+<div class="border border-teal-200 rounded p-4 bg-teal-50/30">
+
+### Vendor catalogs
+
+- [Google Workspace Skills](https://mcpservers.org/agent-skills/author/google) — Gmail, Calendar, Docs, Drive, Sheets, Slides, Tasks
+- [Anthropic skills](https://github.com/anthropics/skills) — `pdf`, `docx`, `pptx`, `xlsx`, `internal-comms`
+- [Notion Skills](https://www.notion.so/skills) — Meeting Intelligence, Knowledge Capture.
+
+</div>
+
+<div class="border border-slate-200 rounded p-4">
+
+### Coding methodology
+
+- [obra/superpowers](https://github.com/obra/superpowers) — skills як обов'язкові workflows
+- [agentskills.io](https://agentskills.io) — стандарт `SKILL.md`
+- [MCP Servers Skills](https://mcpservers.org/agent-skills) — каталог 100+ skills.
+
+</div>
+
+<div class="border border-slate-200 rounded p-4 col-span-2">
+
+### Ці слайди
+
+[koldovsky.github.io/2026-fwdays-ai-summit-superskills](https://koldovsky.github.io/2026-fwdays-ai-summit-superskills/) — усі лінки клікабельні.
+
+</div>
+
+</div>
 
 ---
 layout: center

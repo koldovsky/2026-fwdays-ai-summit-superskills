@@ -1,0 +1,81 @@
+:root {
+  --slidev-theme-primary: #1aa39a;
+}
+
+html,
+body,
+#app {
+  background-color: #ffffff;
+}
+
+.slidev-layout {
+  background-color: #ffffff;
+  color: #0f172a;
+  overflow-y: auto;
+}
+
+.slidev-layout h1,
+.slidev-layout h2,
+.slidev-layout h3,
+.slidev-layout h4 {
+  color: #0f172a;
+}
+
+.slidev-layout h1 {
+  color: #0f172a;
+}
+
+.slidev-layout a {
+  color: var(--slidev-theme-primary);
+}
+
+.slidev-layout :not(pre) > code {
+  color: #0f172a;
+  background-color: #f1f5f9;
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  font-size: 0.9em;
+  border: 1px solid #e2e8f0;
+}
+
+.slidev-layout :not(pre) > code * {
+  color: inherit !important;
+  background: transparent !important;
+}
+
+.slidev-layout blockquote {
+  border-left-color: var(--slidev-theme-primary);
+  color: #334155;
+}
+
+.slidev-layout table {
+  font-size: 0.95em;
+}
+
+.slidev-layout table th {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.slidev-layout table td,
+.slidev-layout table th {
+  border-color: #e2e8f0;
+}
+
+/* Section / cover layouts: enforce white background */
+.slidev-layout.cover,
+.slidev-layout.section,
+.slidev-layout.center,
+.slidev-layout.intro,
+.slidev-layout.end {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+/* Hide built-in Slidev UI overlays */
+#slidev-controls,
+.slidev-controls,
+#slidev-goto-dialog,
+.slidev-quick-overview {
+  display: none !important;
+}

@@ -1,0 +1,25 @@
+{
+  "name": "2026-fwdays-ai-summit-superskills",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "slidev build",
+    "dev": "slidev --open",
+    "export": "slidev export --per-slide --format pdf",
+    "export:hq": "slidev export --per-slide --scale 3",
+    "export:slides": "slidev export --format png",
+    "format": "prettier --write \"slides.md\" \"pages/**/*.md\"",
+    "format:check": "prettier --check \"slides.md\" \"pages/**/*.md\"",
+    "gen:qr": "node -e \"require('qrcode').toFile('public/qr-deck.svg','https://koldovsky.github.io/2026-fwdays-ai-summit-superskills/',{type:'svg',errorCorrectionLevel:'H',margin:1,color:{dark:'#0f172a',light:'#ffffff'}}).then(()=>console.log('public/qr-deck.svg written'))\""
+  },
+  "dependencies": {
+    "@slidev/cli": "^51.4.0",
+    "@slidev/theme-default": "latest",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "prettier": "^3.7.4",
+    "prettier-plugin-slidev": "^1.0.5",
+    "qrcode": "^1.5.4"
+  }
+}

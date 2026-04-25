@@ -28,6 +28,87 @@ layout: center
 class: "!bg-white"
 ---
 
+# Програмуйте skills, не features
+
+<div class="mt-6 text-xl leading-relaxed max-w-4xl mx-auto">
+
+NanoClaw — лайтова альтернатива OpenClaw на Anthropic Claude Agent SDK.
+Продукт із 28k зірок, який доводить тезу до архітектурного принципу.
+
+</div>
+
+<v-clicks>
+
+<div class="mt-6 text-lg text-slate-700 max-w-4xl mx-auto">
+
+Trunk залишається мінімальним: реєстр (registry) і інфраструктура.
+
+</div>
+
+<div class="text-lg text-slate-700 max-w-4xl mx-auto">
+
+Канали (Telegram, Slack, Discord) і провайдери (Codex, Ollama) — це skills,
+які користувач ставить командою `/add-<name>` у власний fork.
+
+</div>
+
+<div class="text-lg text-teal-700 max-w-4xl mx-auto">
+
+Не додавайте features у ядро. Додавайте skills — і кожен fork залишається
+рівно настільки великим, скільки користувачу треба.
+
+</div>
+
+</v-clicks>
+
+---
+class: "!bg-white"
+---
+
+# NanoClaw pattern для skill-native продуктів
+
+```mermaid
+graph LR
+  Trunk["Мінімальний trunk<br/>(registry + infra)"] --> Skill["/add-channel<br/>/add-provider<br/>/customize"]
+  Skill --> Fork["Ваш fork<br/>(тільки потрібні модулі)"]
+  Fork --> Agent["Агент із потрібними<br/>capabilities"]
+  Agent -->|"описав проблему в чаті"| Claude["Claude Code<br/>модифікує код fork-у"]
+  Claude --> Fork
+```
+
+<div class="grid grid-cols-3 gap-4 mt-6 text-sm">
+
+<div class="border border-slate-200 rounded p-3">
+
+**Small enough to understand**
+
+Один процес, кілька файлів — Claude Code може провести по всьому коду.
+
+</div>
+
+<div class="border border-slate-200 rounded p-3">
+
+**Skills over features**
+
+Trunk — це реєстр. Усі channels і providers живуть на skill-гілках.
+
+</div>
+
+<div class="border border-teal-200 rounded p-3 bg-teal-50/30">
+
+**Customization = code changes**
+
+Замість config sprawl — Claude Code міняє ваш fork під ваш кейс.
+
+</div>
+
+</div>
+
+---
+layout: center
+class: "!bg-white"
+---
+
 # З чого почати — реальні skills
 
 <div class="mt-6 grid grid-cols-2 gap-4 max-w-3xl mx-auto text-left text-sm">
@@ -48,7 +129,8 @@ class: "!bg-white"
 
 - [obra/superpowers](https://github.com/obra/superpowers) — skills як обов'язкові workflows
 - [agentskills.io](https://agentskills.io) — стандарт `SKILL.md`
-- [MCP Servers Skills](https://mcpservers.org/agent-skills) — каталог 100+ skills.
+- [MCP Servers Skills](https://mcpservers.org/agent-skills) — каталог 100+ skills
+- [qwibitai/nanoclaw](https://github.com/qwibitai/nanoclaw) — skill-native продукт як приклад патерну.
 
 </div>
 
